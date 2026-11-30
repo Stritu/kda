@@ -1,3 +1,8 @@
+<!-- ============================================================================
+     README NUEVO → Stritu/kda/README.md
+     Demo pública: https://stritu.github.io/kda/
+     ============================================================================ -->
+
 # K/DA — FIRESTARTER: el regreso
 
 [![Demo](https://img.shields.io/badge/Demo-GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white)](https://stritu.github.io/kda/)
@@ -54,3 +59,7 @@ python -m http.server 8000
 
 El proyecto está desplegado con **GitHub Pages**. Los cambios en `master` se
 publican automáticamente en `https://stritu.github.io/kda/`.
+
+---
+
+**Temas sugeridos para el repo** (`About` → engranaje): `html`, `css`, `javascript`, `web-design`, `responsive`, `landing-page`, `accessibility`.

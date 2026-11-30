@@ -13,9 +13,7 @@ Worlds 2026.
 
 > 🌐 **[Ver la web publicada](https://stritu.github.io/kda/)**
 
-<!-- Captura: sustituye por tu PNG real
 ![Captura de la landing page](assets/preview.png)
--->
 
 ## Qué incluye
 
